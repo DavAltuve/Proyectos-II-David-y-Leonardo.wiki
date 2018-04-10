@@ -15,3 +15,10 @@ Como podemos observar tenemos cuatro estados los cuales explicaremos a continuac
 
 ### Protocolo de comunicación 
 Para enviar los datos se procede a empaquetar los valores del sensor analógico (sharp y flexiforce) y digital(encoder) en una trama de tres Bytes, la manera de hacerlo es la siguiente:
+![Protocolo](https://github.com/DavAltuve/Proyectos-II-David-y-Leonardo/blob/master/Imagenes/Protocolo.PNG)
+
+El primer Byte corresponde a una mascara que inicia con la letra F, seguidamente del numero de canales que se va a enviar, como solo se enviara un sensor a la vez se utilizara el valor 1. El próximo Byte comienza con dos ceros seguidamente del valor de dos sensores digitales, para nuestro proyecto solo se uso el encoder por lo que solamente cambiara un solo bit el otro siempre estará en cero, luego se colocan los 5 bits mas significativo del valor leído por el Adc. Por ultimo el siguiente Byte tendrá un cero al inicio seguido de los 7 bits restantes del valor del Adc.
+
+### Componentes
+
+
