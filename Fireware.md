@@ -29,4 +29,9 @@ Los componentes que se añadieron al proyecto fueron los siguientes:
 * ArduinoPaso y ArduinoServo: Son pines de salidas que se configuraron para que generen los pulsos de 1ms que se explicaron anteriormente.
 * Vuelta: Corresponde a un led que enciende cuando el encoder se encuentra bloqueado lo que permite determinar cuando se completa una vuelta.
 * Comenzar y Pesar: son componentes configurados en los pulsadores antes explicados, los cuales generan una interrupción cuando son presionados y determinan si se pasa a los estados Medir o a Pesar.
+### Código
+En los siguientes enlaces se puede descargar el proyecto completo en Codewarrior o los archivos principales por separados:
+
+
+## Arduino
  
