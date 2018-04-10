@@ -3,7 +3,7 @@
 En esta sección se procede a explicar la implementación de los códigos del microcontrolador (DemoQE) y del Arduino por lo que procedemos a dividirlo en dos partes.
 
 ## DemoQE
-Se diseño una maquina de estados que permite realizar todas las tareas necesaria para el funcionamiento del escaner, esta maquina es la siguiente:
+Se diseño una máquina de estados que permite realizar todas las tareas necesaria para el funcionamiento del escaner, esta maquina es la siguiente:
 
 ![Maquina de estados](https://github.com/DavAltuve/Proyectos-II-David-y-Leonardo/blob/master/Imagenes/Maquina%20de%20estados.PNG)
 
