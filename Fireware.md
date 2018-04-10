@@ -34,4 +34,10 @@ En los siguientes enlaces se puede descargar el proyecto completo en Codewarrior
 
 
 ## Arduino
-Se utiliza el Arduino como un esclavo y solo se encarga de mover un paso los motores según sea la interrupción que reciba, es decir, cuando detecta un pulso por 
+Se utiliza el Arduino como un esclavo y solo se encarga de mover un paso los motores según sea la interrupción que reciba, es decir, cuando detecta un pulso por los pines 2 o 3 se genera una interrupción que ejecuta las funciones necesarias para mover el motor solicitado. Se utilizan los pines 2 y 3 ya que son los que permiten crear interrupciones en el Arduino Uno, dichas interrupciones se configuran utilizando la siguiente linea de código attachInterrupt(digitalPinToInterrupt(pinInt1),paso,RISING) , donde el primer parámetro corresponde al pin que se va a utilizar seguido de la función que se ejecutara cuando se detecte esa interrupción y por ultimo cuando ocurre, en este caso se quiere que sea cuando detecte un cambia de un estado bajo a uno alto (pulso de subida).
+
+Las funciones definidas son las siguientes:
+* Paso: se ejecuta cuando se detecta el pulso en el pin 2 y se encarga de mover el motor de paso un paso en sentido horario.
+* PasoServo: se ejecuta cuando se detecta el pulso por el pin 3  y se encarga de mover 5 grados el servomotor.
+
+El código implementado se puede descargar en el siguiente link. [Código Arduino](https://github.com/DavAltuve/Proyectos-II-David-y-Leonardo/blob/master/Codigo/Codigo_Escaner_Arduino.ino)
