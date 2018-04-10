@@ -20,5 +20,13 @@ Para enviar los datos se procede a empaquetar los valores del sensor analógico 
 El primer Byte corresponde a una mascara que inicia con la letra F, seguidamente del numero de canales que se va a enviar, como solo se enviara un sensor a la vez se utilizara el valor 1. El próximo Byte comienza con dos ceros seguidamente del valor de dos sensores digitales, para nuestro proyecto solo se uso el encoder por lo que solamente cambiara un solo bit el otro siempre estará en cero, luego se colocan los 5 bits mas significativo del valor leído por el Adc. Por ultimo el siguiente Byte tendrá un cero al inicio seguido de los 7 bits restantes del valor del Adc.
 
 ### Componentes
-
-
+Los componentes que se añadieron al proyecto fueron los siguientes:
+![Componentes](https://github.com/DavAltuve/Proyectos-II-David-y-Leonardo/blob/master/Imagenes/Componentes.PNG)
+* AD1: Corresponde al modulo del conversor analógico digital el cual se configuro con dos canales, a una velocidad de conversión de 5.4us y utilizando los pines PTA0 para el canal 1 y PTA1 para el canal 0.
+* AS1: Consiste en el modulo que permite la comunicación seria, se configura a una velocidad de 115200 bauidios.
+* DIGITAL: Configura el pin PTD7 como entrada, para el sensor digital (encoder). 
+* Leds: Los componentes Ledini y Ledpeso se colocaron para poder identificar en que etapa del proceso se encuentra la maquina de estado, sea midiendo los puntos del escaner o el peso del objeto.
+* ArduinoPaso y ArduinoServo: Son pines de salidas que se configuraron para que generen los pulsos de 1ms que se explicaron anteriormente.
+* Vuelta: Corresponde a un led que enciende cuando el encoder se encuentra bloqueado lo que permite determinar cuando se completa una vuelta.
+* Comenzar y Pesar: son componentes configurados en los pulsadores antes explicados, los cuales generan una interrupción cuando son presionados y determinan si se pasa a los estados Medir o a Pesar.
+ 
