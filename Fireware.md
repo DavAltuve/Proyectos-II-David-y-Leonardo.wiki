@@ -14,4 +14,4 @@ Como podemos observar tenemos cuatro estados los cuales explicaremos a continuac
 4. Pesar: Consiste en realizar una medida por el canal 0 del Adc y enviarla a la computadora con el protocolo, luego de terminar el envío se regresa al estado de esperar.
 
 ### Protocolo de comunicación 
-Para enviar los datos se procede a empaquetar los valores del sensor analogico (sharp y flexiforce) y digital(encoder) en una trama de tres Bytes, la manera de hacerlo es la siguiente:
+Para enviar los datos se procede a empaquetar los valores del sensor analógico (sharp y flexiforce) y digital(encoder) en una trama de tres Bytes, la manera de hacerlo es la siguiente:
