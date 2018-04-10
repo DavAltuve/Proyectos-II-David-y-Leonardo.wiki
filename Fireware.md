@@ -34,4 +34,4 @@ En los siguientes enlaces se puede descargar el proyecto completo en Codewarrior
 
 
 ## Arduino
- 
+Se utiliza el Arduino como un esclavo y solo se encarga de mover un paso los motores según sea la interrupción que reciba, es decir, cuando detecta un pulso por 
