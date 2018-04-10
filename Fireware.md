@@ -1,6 +1,6 @@
 # Fireware
 
-En esta sección se procede a explicar la implementación de los codigos del microcontrolador (DemoQE) y del Arduino por lo que procedemos a dividirlo en dos partes.
+En esta sección se procede a explicar la implementación de los códigos del microcontrolador (DemoQE) y del Arduino por lo que procedemos a dividirlo en dos partes.
 
 ## DemoQE
 Se diseño una maquina de estados que permite realizar todas las tareas necesaria para el funcionamiento del escaner, esta maquina es la siguiente:
