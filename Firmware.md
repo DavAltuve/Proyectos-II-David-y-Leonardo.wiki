@@ -40,4 +40,5 @@ Las funciones definidas son las siguientes:
 * Paso: se ejecuta cuando se detecta el pulso en el pin 2 y se encarga de mover el motor de paso un paso en sentido horario.
 * PasoServo: se ejecuta cuando se detecta el pulso por el pin 3  y se encarga de mover 5 grados el servomotor.
 
-El código implementado se puede descargar en el siguiente link. [Código Arduino](https://github.com/DavAltuve/Proyectos-II-David-y-Leonardo/blob/master/Codigo/Codigo_Escaner_Arduino.ino)
+El código implementado se puede descargar en el siguiente link. [Código Arduino](https://github.com/DavAltuve/Proyectos-II-David-y-Leonardo/blob/master/Codigo/Codigo_Escaner_Arduino.ino), ademas el programa se comporta según el siguiente diagrama:
+![](https://github.com/DavAltuve/Proyectos-II-David-y-Leonardo/blob/master/Imagenes/diagramaArduino.PNG)
