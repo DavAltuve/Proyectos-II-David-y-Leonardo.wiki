@@ -1,4 +1,4 @@
-# Fireware
+# Firmware
 
 En esta sección se procede a explicar la implementación de los códigos del microcontrolador (DemoQE) y del Arduino por lo que procedemos a dividirlo en dos partes.
 
