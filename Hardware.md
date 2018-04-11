@@ -20,4 +20,10 @@ En este caso se utilizó el [SN74LS04N](www.ti.com/lit/ds/symlink/sn74ls04.pdf) 
 ![Regulador 3V](https://github.com/DavAltuve/Proyectos-II-David-y-Leonardo/blob/master/Imagenes/RegCirc.png)
 ![Montaje regulador 3V](https://github.com/DavAltuve/Proyectos-II-David-y-Leonardo/blob/master/Imagenes/RegMont.png)
 
+## Amplificador inversor
+Para el sensor FlexiForce A-201 se utilizó un amplificador [TL082](http://www.ti.com/lit/ds/symlink/tl082.pdf) en configuración inversor, para manejar la alimentación de -5 voltios que se utilizó en las terminales del FlexiForce. Cabe destacar que en la literatura se suele recomendar el uso del FlexiForce con resistencias de unos 5MΩ pero el TL084 no tiene un margen de ganancia lo suficientemente grande como para tener una resistencia de ese valor en la red de realimentación lo que le causa inestabilidad, por lo tanto se utilizó una resistencia de 100KΩ con la cual la sensibilidad fue mucho menor a la esperada. 
+![Circuito de adquisición Flexi Force](https://github.com/DavAltuve/Proyectos-II-David-y-Leonardo/blob/master/Imagenes/FlexiForceCircuit.png)
+
+![Tl082](https://github.com/DavAltuve/Proyectos-II-David-y-Leonardo/blob/master/Imagenes/TL082.png)
+![Montaje FlexiForce](https://github.com/DavAltuve/Proyectos-II-David-y-Leonardo/blob/master/Imagenes/FlexiforceMont.png)
 
