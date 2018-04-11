@@ -39,3 +39,16 @@ Para el manejo de los embobinados del motor 28byj-48, se utilizó un arreglo de 
 El [FlexiForce](https://cdn.sparkfun.com/datasheets/Sensors/Pressure/A401-force-sensor.pdf) es un sensor medidor de fuerza, también puede ser implementado en la medición de peso. Está basado en la tecnología de los sistemas micro-electromecánicos y opera bajo el principio del efecto túnel de esta manera cuando se ejerce una presión sobre su superficie, este disminuye su resistencia haciendo que el voltaje entre sus terminales aumente. 
 ![FlexiForce](https://github.com/DavAltuve/Proyectos-II-David-y-Leonardo/blob/master/Imagenes/FlexiImg.png)
 ![](https://github.com/DavAltuve/Proyectos-II-David-y-Leonardo/blob/master/Imagenes/FlexiCaminos.png)
+
+### Sensor Infarrojo SHARP
+En esta implementación se utilizó el sensor [SHARP](www.sparkfun.com/datasheets/Components/GP2Y0A21YK.pdf) utilizado con una alimentación de 5 voltios, directamente adquirido por el circuito de acondicionamiento analógico. El infrarrojo por ser un sensor de proximidad, permitió realizar las mediciones de distancia de los puntos pertenecientes al objeto a escanear. El principio de funcionamiento es bastante sencillo, bastado en la reflexión de un haz de luz infrarroja. 
+
+![](https://github.com/DavAltuve/Proyectos-II-David-y-Leonardo/blob/master/Imagenes/SHARPsens.png)
+![](https://github.com/DavAltuve/Proyectos-II-David-y-Leonardo/blob/master/Imagenes/CurvaSharp.PNG)
+
+### Optoacoplador
+Para determinar cuando el motor ha girado 360 grados, fue necesario un encoder óptico que funcionó como un sensor lógico, que da un nivel de 5 voltios al interrumpir el haz de luz. 
+![](https://github.com/DavAltuve/Proyectos-II-David-y-Leonardo/blob/master/Imagenes/optocoupler.png)
+![](https://github.com/DavAltuve/Proyectos-II-David-y-Leonardo/blob/master/Imagenes/OptoCircuit.png)
+
+Ademas es importante destacar que en la carpeta de [Acondicionamiento](https://github.com/DavAltuve/Proyectos-II-David-y-Leonardo/tree/master/Acondicionamiento) se encuentran todas las simulaciones realizadas en Multisim.
