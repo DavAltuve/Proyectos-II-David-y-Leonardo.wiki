@@ -12,5 +12,5 @@ El Arduino funciona como un esclavo, el cual maneja el control del Servomotor y 
 Los demás elementos corresponden a los motores y sensores a utilizar.
 Para facilitar la implementación del proyecto se dividió en tres etapas:
 * [Hardware](https://github.com/DavAltuve/Proyectos-II-David-y-Leonardo/wiki/Hardware)
-* [Firmware](https://github.com/DavAltuve/Proyectos-II-David-y-Leonardo/wiki/Fireware) 
+* [Firmware](https://github.com/DavAltuve/Proyectos-II-David-y-Leonardo/wiki/Firmware) 
 * [Software](https://github.com/DavAltuve/Proyectos-II-David-y-Leonardo/wiki/Software)
