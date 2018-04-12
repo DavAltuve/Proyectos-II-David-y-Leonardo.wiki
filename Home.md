@@ -28,4 +28,6 @@ Se tomaron 2050 muestras por cada giro para obtener los siguientes resultados:
 
 Cabe destacar que en la primera y ultima imagen se midieron tres niveles verticales y para la segunda se tomaron 5 niveles. Los resultados para la forma cilíndrica son aceptables, pero al momento de escaner el cubo nos encontramos con que la resolución del sensor infrarrojo no permitía captar bien la diferencia entre las escunas del cubo por lo que la figura se deformo en esas regiones.  
 
-Ademas se realizaron mediciones
+Ademas se probo con un cubo mucho mas grande y solo se tomo un nivel y se obtuvo lo siguiente:
+![](https://github.com/DavAltuve/Proyectos-II-David-y-Leonardo/blob/master/Imagenes/Rcua.PNG)
+Como las dimensiones eran mas grandes (10cm cada lado) llegamos a la conclusión que uno de los posibles factores que genero la medida errónea del cubo pequeño era la resolución del sensor.
