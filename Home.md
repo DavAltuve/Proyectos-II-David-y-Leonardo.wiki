@@ -30,4 +30,6 @@ Cabe destacar que en la primera y ultima imagen se midieron tres niveles vertica
 
 Ademas se probo con un cubo mucho mas grande y solo se tomo un nivel y se obtuvo lo siguiente:
 ![](https://github.com/DavAltuve/Proyectos-II-David-y-Leonardo/blob/master/Imagenes/Rcua.PNG)
-  Como las dimensiones eran mas grandes (10cm cada lado) llegamos a la conclusión que uno de los posibles factores que genero la medida errónea del cubo pequeño era la resolución del sensor.
+  
+
+Como las dimensiones eran mas grandes (10cm cada lado) llegamos a la conclusión que uno de los posibles factores que genero la medida errónea del cubo pequeño era la resolución del sensor.
