@@ -14,3 +14,18 @@ Para facilitar la implementación del proyecto se dividió en tres etapas:
 * [Hardware](https://github.com/DavAltuve/Proyectos-II-David-y-Leonardo/wiki/Hardware)
 * [Firmware](https://github.com/DavAltuve/Proyectos-II-David-y-Leonardo/wiki/Firmware) 
 * [Software](https://github.com/DavAltuve/Proyectos-II-David-y-Leonardo/wiki/Software)
+
+# Resultados
+Las pruebas se realizaron con un cilindro y con un cubo, quedando el montaje de la siguiente manera:
+![](https://github.com/DavAltuve/Proyectos-II-David-y-Leonardo/blob/master/Imagenes/montcili.jpeg)
+![](https://github.com/DavAltuve/Proyectos-II-David-y-Leonardo/blob/master/Imagenes/montcili2.jpeg)
+![](https://github.com/DavAltuve/Proyectos-II-David-y-Leonardo/blob/master/Imagenes/montcubo.jpeg)
+
+Se tomaron 2050 muestras por cada giro para obtener los siguientes resultados:
+![](https://github.com/DavAltuve/Proyectos-II-David-y-Leonardo/blob/master/Imagenes/Rcilindro3.PNG)
+![](https://github.com/DavAltuve/Proyectos-II-David-y-Leonardo/blob/master/Imagenes/Rcilindro5.PNG)
+![](https://github.com/DavAltuve/Proyectos-II-David-y-Leonardo/blob/master/Imagenes/Rcubo.PNG)
+
+Cabe destacar que en la primera y ultima imagen se midieron tres niveles verticales y para la segunda se tomaron 5 niveles. Los resultados para la forma cilíndrica son aceptables, pero al momento de escaner el cubo nos encontramos con que la resolución del sensor infrarrojo no permitía captar bien la diferencia entre las escunas del cubo por lo que la figura se deformo en esas regiones.  
+
+Ademas se realizaron mediciones
