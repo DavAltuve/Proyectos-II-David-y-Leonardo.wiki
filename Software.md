@@ -14,3 +14,10 @@ Primero se comienza determinado el radio el cual equivale al valor de la medici�
 
 ![](https://github.com/DavAltuve/Proyectos-II-David-y-Leonardo/blob/master/Imagenes/Calculoc.png)
 
+Finalmente se almacena estos datos en un archivo .txt. En el siguiente enlace se encuentran todos los archivos resultantes de las mediciones. [Archivos](https://github.com/DavAltuve/Proyectos-II-David-y-Leonardo/tree/master/Resultado)
+
+## Representación 3D 
+
+Luego de tener todos los archivos de las mediciones realizadas, se implemento un programa en Matlab que leyera dichos archivos y realizara la representación 3D del objeto , así como también, una vista superior para observar mejor la forma captada. El código utiliza la funciones fopen para leer el archivo, luego texscan para almacenar los valores del archivo en una matriz A que luego con la función plot3 se procede a realizar la representación 3D del objeto y con la funcion plot se realiza la vista superior.
+
+Este código se encuentra en el siguiente enlace.  [Código Matlab](https://github.com/DavAltuve/Proyectos-II-David-y-Leonardo/blob/master/Codigo/Codig_Plot3D.m)
